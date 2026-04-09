@@ -48,7 +48,7 @@ docker compose version
 
 ### 1. Клонировать репозиторий
 ```bash
-git clone https://gitflic.ru/project/topalek/url-shortener
+git clone https://github.com/topalek/url-shortener.git
 cd url-shortener
 ```
 
